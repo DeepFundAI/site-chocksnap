@@ -1,0 +1,19 @@
+{
+  "name": "ChockSnap",
+  "short_name": "ChockSnap",
+  "version": "1.0.1",
+  "author": "DeepFundAI",
+  "copyright": "© 2026 DeepFundAI · Original Work. All Rights Reserved. Unauthorized mirroring or redistribution prohibited.",
+  "description": "Trim ballast in one second, swipe four trigger chocks in sync, launch giant steel hulls broadside into the river, and ride the 20m wave.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0B1520",
+  "theme_color": "#182A3D",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
